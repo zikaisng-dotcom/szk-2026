@@ -127,6 +127,12 @@ FINAL VERDICT  : EMULATOR (QEMU mps2-an385)
 
 ![AI 截图 1](ai1.png)
 
+图 1：我判断 LAN ID 与 DWT 两项检查相互独立（一个查外设、一个查 CPU 调试单元），AI 回复并补充了“独立性体现在检查对象上，但不代表两项同时可靠”。
+
 ![AI 截图 2](ai2.png)
 
+图 2：我判断 CPUID 不能作为判据，因为 QEMU 会把 Cortex-M3 的 CPUID 模拟成真实值；AI 回复确认并说明这类检查应归入“失败的尝试”。
+
 ![AI 截图 3](ai3.png)
+
+图 3：我判断 SYST_CALIB 不可靠，因为文档没有给出参考时钟；AI 补充了 NOREF/TENMS 的前提以及无法获得真实期望值的问题。
